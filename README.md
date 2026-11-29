@@ -1,14 +1,5 @@
-<!--
-    Dear user using my README as a base
-    to create your own, I’m happy to authorize its use 
-    and I’m glad you liked it! I just kindly ask for one thing:
-
-    Please, leave a star on my README it would truly make my day :)
-    GitHub: https://github.com/Glauedson
--->
-
 <!-- Banner  -->
-<a href="https://github.com/Glauedson">
+<a href="https://github.com/unorthodoxfg">
   <img src="assets/images/Banner Persona.svg" alt="Banner"  style="width:100%; height:auto"/>
 </a>
 
@@ -45,11 +36,11 @@
 
 <div align="justify">
 
-I am a graduated **Software Developer** with a degree in `Systems Analysis and Development`, currently working as a **freelancer** while actively seeking an opportunity in the **technology field**. My professional journey is driven by **continuous learning**, **practical experience**, and a strong commitment to delivering **complete and functional systems** for real-world needs.
+I am a undergraduated **Network and Cybersecurity** student with a degree in `Computer Science Honours Computer Networking`, currently working as a **freelancer** while actively seeking an opportunity in the **Cybersecurity fields**. My professional journey is driven by **continuous learning**, **practical experience**, and a strong commitment to delivering **complete and functional threats report** for real-world needs.
 
-Over time, I have developed **solid experience** across the **web development ecosystem**, with a strong passion for `Front-End Development`, where **logic meets creativity and visual design**. Alongside web technologies, I have expanded my skills into **mobile development**, focusing on building modern applications using `Android Studio` and `React Native`.
+Over time, I have developed solid experience across the cybersecurity ecosystem, with a strong passion for Attack and Defense Research, where analytical logic meets offensive creativity and resilient architecture. Alongside vulnerability research, I have expanded my skills into network security, focusing on analyzing protocols, traffic behavior, and system hardening using **Linux**, **Wireshark**, and controlled lab environments
 
-At the moment, I am working as a **freelancer**, developing **complete systems** for companies in my city, from **planning and interface design** to **implementation and delivery**. This hands-on experience has strengthened my **problem-solving skills**, **technical versatility**, and ability to understand **business needs**, while constantly pushing me to grow as a **developer and professional**.
+At the moment, I am dedicating my time to cybersecurity research, building and testing attack-and-defense lab environments, from threat modeling and reconnaissance to vulnerability analysis and defensive mitigation. This hands-on practice has strengthened my analytical problem-solving skills, technical versatility, and ability to understand real-world risk, while constantly pushing me to grow toward becoming a network and cybersecurity expert.
 
 </div>
 
@@ -62,7 +53,7 @@ At the moment, I am working as a **freelancer**, developing **complete systems**
   </br>
 
   <!-- Pinterest -->
-  <a href="https://br.pinterest.com/Glauedson_/" target="_blank">
+  <a href="https://pin.it/7bfJKgYzZ" target="_blank">
     <img width="130px" 
           src="https://img.shields.io/badge/Pinterest-FF0000?style=for-the-badge&logo=Pinterest&logoColor=white" 
           alt="Pinterest"
@@ -76,7 +67,7 @@ At the moment, I am working as a **freelancer**, developing **complete systems**
           title="My Linkedin"/>
   </a>
   <!-- GMail  -->
-  <a href="https://mail.google.com/mail/?view=cm&to=glauedson.dev@gmail.com" target="_blank">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=aqzlansyakir@gmail.com" target="_blank">
     <img width="97px" 
           src="https://img.shields.io/badge/Gmail-FF0000?style=for-the-badge&logo=gmail&logoColor=white" 
           alt="E-mail"
